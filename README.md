@@ -39,7 +39,7 @@
 
 <h3>Installation</h3>
 <pre>
-git clone https://github.com/your-username/textutils.git
+git clone https://github.com/Shrey1006/textutils.git
 cd textutils
 npm install
 npm start
@@ -47,7 +47,7 @@ npm start
 
 <h2>📷 Preview</h2>
 <p>
-  Add screenshots or a demo GIF here to showcase the application UI.
+  <img width="1919" height="887" alt="image" src="https://github.com/user-attachments/assets/98e51a70-7d20-4033-8d9b-52495155c590" />
 </p>
 
 <h2>📌 Use Cases</h2>
